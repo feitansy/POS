@@ -1,0 +1,7 @@
+- [x] Revert templates/base.html: Remove {% block navbar %} wrapper
+- [x] Revert templates/accounts/login.html: Remove {% block navbar %}{% endblock %}
+- [x] Revert templates/accounts/signup.html: Remove {% block navbar %}{% endblock %}
+- [x] Revert templates/accounts/password_reset.html: Remove {% block navbar %}{% endblock %}
+- [x] Revert templates/accounts/password_reset_done.html: Remove {% block navbar %}{% endblock %}
+- [x] Revert templates/accounts/password_reset_confirm.html: Remove {% block navbar %}{% endblock %}
+- [x] Revert templates/accounts/password_reset_complete.html: Remove {% block navbar %}{% endblock %}
